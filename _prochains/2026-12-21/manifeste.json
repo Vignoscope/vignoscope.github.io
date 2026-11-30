@@ -1,18 +1,18 @@
 {
  "semaine": "2026-12-21",
- "prepare": "2026-11-25",
+ "prepare": "2026-11-30",
  "fichiers": {
   "defis/defi-2026-12-21.html": {
    "avant": null,
-   "apres": "30fdb0e29ed0e753e1b1a453d4ab36d37c50b29adddfa76f41b4885b2faf53d6"
+   "apres": "244a81023121ee5be02649f055146ac961c9f9830a76482d3d8099e7504ab8b4"
   },
   "defis/index.html": {
-   "avant": "3519942676208d1edc69258bd9e49fd120e00537a7d0a46a390ea9d94be792c2",
-   "apres": "14619040dcba18e7c0c9cb5a9a7697e2604dda18e7982a0ce48d98fdb61de3c2"
+   "avant": "bad9d69333c42b9103987b4c7ec04907004b7d6ac1b412eeedd04cc6478226ea",
+   "apres": "d15e291899f59646c8228dcae4c8d51ab2177b71fa15b4c0aaf4ca059f391a87"
   },
   "quiz/index.html": {
-   "avant": "9e35cf698525b6443451990d8a9e5d5174a51355e6cdabc008991555e44dd984",
-   "apres": "700872066dfa966ae69b227e3c78ece82e5c8f4c4b2d12101d1b19787c667828"
+   "avant": "94ba2968df6bd65b41f32fdcaa66872c40da353a56225f1e853540fb503f5604",
+   "apres": "e85b7face8d5da9a424285b690d4ac7c95fd3059c108b389168d05e516a862c8"
   }
  },
  "plan": {
@@ -32,10 +32,6 @@
    {
     "loc": "https://vignoscope.github.io/defis/defi-2026-12-07.html",
     "ligne": "<url><loc>https://vignoscope.github.io/defis/defi-2026-12-07.html</loc><lastmod>2026-12-21</lastmod></url>"
-   },
-   {
-    "loc": "https://vignoscope.github.io/defis/defi-2026-11-30.html",
-    "ligne": "<url><loc>https://vignoscope.github.io/defis/defi-2026-11-30.html</loc><lastmod>2026-12-21</lastmod></url>"
    },
    {
     "loc": "https://vignoscope.github.io/defis/",

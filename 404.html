@@ -24,6 +24,14 @@ main{padding-top:8px;padding-bottom:32px}
 header.site{display:flex;flex-wrap:wrap;align-items:center;gap:4px 18px;padding-top:max(12px,env(safe-area-inset-top,0px));padding-bottom:10px;border-bottom:1px solid var(--rule)}
 header.site nav,footer.site nav{display:flex;flex-wrap:wrap;gap:2px 16px}
 header.site a,footer.site a{display:inline-block;padding:10px 0;text-decoration:none;font-weight:600}
+/* Sélecteur de langue (30 novembre 2026) : drapeau + code de la langue d’arrivée, à droite sur ordinateur, à côté du logo sur téléphone */
+header.site a.langue{display:inline-flex;align-items:center;gap:7px;padding:6px 12px 6px 9px;border:1px solid var(--rule);border-radius:999px;background:var(--bg);color:var(--fg);font-size:.86rem;font-weight:700;letter-spacing:.05em;line-height:1.2;white-space:nowrap;position:relative}
+header.site a.langue:hover{border-color:var(--wine);background:var(--wash)}
+header.site a.langue:focus-visible{outline:2px solid var(--wine);outline-offset:2px}
+a.langue .drapeau{display:block;flex:none;width:21px;height:14px;border-radius:3px;overflow:hidden;box-shadow:0 0 0 1px rgba(110,90,95,.38)}
+a.langue .drapeau svg{display:block;width:100%;height:100%}
+@media (pointer:coarse){header.site a.langue::after{content:"";position:absolute;inset:-6px -4px}}
+@media (max-width:640px){header.site>.marque{order:0}header.site>a.langue{order:1}header.site>nav{order:2;flex-basis:100%}header.site>form.chercher{order:3}}
 .marque{font-family:"Bodoni Moda",Georgia,serif;font-size:1.25rem;color:var(--fg)!important;margin-right:auto}.marque img{width:26px;height:26px;vertical-align:-5px;margin-right:.45rem}
 footer.site{border-top:1px solid var(--rule);padding-top:8px;padding-bottom:max(24px,env(safe-area-inset-bottom,0px));font-size:.95rem}
 h1{font-family:"Bodoni Moda",Georgia,serif;font-size:2.1rem;line-height:1.12;margin:.25em 0 .3em;text-wrap:balance}
